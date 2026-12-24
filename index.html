@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guru Rohid | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">GURU<span>.</span></h2>
+
+            <div class="nav-buttons">
+                <button class="theme-btn" id="themeBtn"
+                        aria-label="Switch to light mode">☀️</button>
+                <button class="menu-btn" id="menuBtn"
+                        aria-label="Toggle menu"
+                        aria-expanded="false">☰</button>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="hero" id="home">
+        <div class="hero-image">
+            <div class="circle">
+                <img src="image.png" alt="Guru Rohid">
+            </div>
+            <div class="floating-card">✨ Creative Developer</div>
+        </div>
+
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hello, I'm <span>Guru Rohid</span></h1>
+            <h2>I'm a <span>Web Developer</span></h2>
+
+            <p class="description">
+                Passionate Computer Science Engineering student
+                interested in web development and programming.
+                Always ready to learn new technologies and create
+                innovative digital experiences.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="btn primary">Explore More →</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+
+            <div class="social">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>PYTHON</span>
+                <span>JAVASCRIPT</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <p class="subtitle">GET TO KNOW ME</p>
+        <h1 class="section-title">About <span>Me</span></h1>
+
+        <div class="about-box">
+            <div class="about-icon">👨‍💻</div>
+            <div>
+                <h2>I'm N. Guru Rohid</h2>
+                <p>
+                    I am an enthusiastic Computer Science and Engineering
+                    student at Rajalakshmi Institute of Technology.
+                    I have an interest in web development and programming.
+                    I enjoy designing websites, learning new technologies
+                    and improving my technical skills.
+                    My goal is to become a successful developer and
+                    create innovative digital experiences.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills-section" id="skills">
+        <p class="subtitle">WHAT I KNOW</p>
+        <h1 class="section-title">My <span>Skills</span></h1>
+
+        <div class="skill-container">
+            <div class="skill-card html">
+                <div class="skill-icon">🌐</div>
+                <h2>HTML</h2>
+                <p>Web Page Structure</p>
+            </div>
+            <div class="skill-card css">
+                <div class="skill-icon">🎨</div>
+                <h2>CSS</h2>
+                <p>Web Page Styling</p>
+            </div>
+            <div class="skill-card python">
+                <div class="skill-icon">🐍</div>
+                <h2>Python</h2>
+                <p>Programming Language</p>
+            </div>
+            <div class="skill-card javascript">
+                <div class="skill-icon">⚡</div>
+                <h2>JavaScript</h2>
+                <p>Interactive Websites</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+        <p class="subtitle">MY LEARNING JOURNEY</p>
+        <h1 class="section-title">My <span>Education</span></h1>
+
+        <div class="timeline">
+            <div class="timeline-card">
+                <span>2024 - 2028</span>
+                <h2>B.E. Computer Science and Engineering</h2>
+                <h3>Rajalakshmi Institute of Technology</h3>
+                <p>Undergraduate Degree</p>
+            </div>
+            <div class="timeline-card">
+                <span>2023 - 2024</span>
+                <h2>Higher Secondary Certificate</h2>
+                <h3>Sri Guru Akkasamy Velammal Matric
+                    Higher Secondary School</h3>
+                <p>12th Standard</p>
+            </div>
+            <div class="timeline-card">
+                <span>2021 - 2022</span>
+                <h2>Secondary School Certificate</h2>
+                <h3>Velammal Academy Matriculation
+                    Higher Secondary School</h3>
+                <p>10th Standard</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="section stats">
+        <p class="subtitle">MY JOURNEY</p>
+        <h1 class="section-title">My <span>Highlights</span></h1>
+
+        <div class="stats-container">
+            <div class="stat-card">
+                <h1 class="counter" data-target="4">4+</h1>
+                <p>Technical Skills</p>
+            </div>
+            <div class="stat-card">
+                <h1 class="counter" data-target="1">1+</h1>
+                <p>Internship</p>
+            </div>
+            <div class="stat-card">
+                <h1 class="counter" data-target="1">1+</h1>
+                <p>Hackathon Prize</p>
+            </div>
+            <div class="stat-card">
+                <h1>100%</h1>
+                <p>Learning Attitude</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects: same layout as the reference image -->
+    <section class="section projects" id="projects">
+        <h1 class="projects-title">My Projects</h1>
+
+        <form id="projectForm" class="project-form">
+            <h2>Add New Project</h2>
+
+            <input type="text" id="projectName"
+                   placeholder="Project Name"
+                   aria-label="Project Name"
+                   maxlength="100" required>
+
+            <textarea id="projectDescription"
+                      placeholder="Project Description"
+                      aria-label="Project Description"
+                      rows="3" maxlength="1000" required></textarea>
+
+            <button type="submit">Add Project</button>
+        </form>
+
+        <div class="project-container" id="projectContainer"></div>
+        <p id="projectStatus" class="project-status"
+           aria-live="polite"></p>
+    </section>
+
+    <!-- Internship and Achievements -->
+    <section class="section experience" id="achievements">
+        <p class="subtitle">MY EXPERIENCE</p>
+        <h1 class="section-title">
+            Internship &amp; <span>Achievements</span>
+        </h1>
+
+        <div class="experience-container">
+            <div class="experience-card">
+                <div class="skill-icon">💼</div>
+                <h2>Internship</h2>
+                <h3>Heavy Vehicle Factor</h3>
+                <p>Internship Experience</p>
+            </div>
+            <div class="experience-card">
+                <div class="skill-icon">🏆</div>
+                <h2>First Prize</h2>
+                <h3>College-Level Hackathon</h3>
+                <p>Achievement</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Journey -->
+    <section class="section journey">
+        <p class="subtitle">MY DEVELOPMENT</p>
+        <h1 class="section-title">Learning <span>Journey</span></h1>
+
+        <div class="journey-card">
+            <h2>01. Started Programming</h2>
+            <p>Started learning programming and computer fundamentals.</p>
+        </div>
+        <div class="journey-card">
+            <h2>02. Web Development</h2>
+            <p>Learning HTML, CSS and JavaScript to build websites.</p>
+        </div>
+        <div class="journey-card">
+            <h2>03. Python Programming</h2>
+            <p>Practising Python programming and logical thinking.</p>
+        </div>
+        <div class="journey-card">
+            <h2>04. Building Projects</h2>
+            <p>Creating practical projects to improve my skills.</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+        <p class="subtitle">LET'S CONNECT</p>
+        <h1 class="section-title">Contact <span>Me</span></h1>
+
+        <div class="contact-box">
+            <p>📧 rohidguru9@gmail.com</p>
+            <p>📱 8072127633</p>
+            <p>📍 Chennai, Tamil Nadu</p>
+            <a href="mailto:rohidguru9@gmail.com" class="btn primary">
+                Send Me an Email →
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <h2>GURU<span>.</span></h2>
+        <p>Designed with ❤️ by N. Guru Rohid</p>
+        <p>© <span id="year"></span> All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
